@@ -928,6 +928,7 @@ h2 em, h3 em { font-weight: 300; font-style: italic; }
   gap: 14px;
   margin-top: 12px;
 }
+.lodging-list + .transport-callout { margin-top: 12px; }
 .lodging-option p { margin: 0 0 4px; }
 .lodging-option > a { display: inline-block; margin-bottom: 4px; color: #564632; font: 16px/1.5 var(--sans); }
 .lodging-option > a:hover { color: #8a634c; }
