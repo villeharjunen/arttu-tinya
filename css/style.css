@@ -685,6 +685,29 @@ h2 em, h3 em { font-weight: 300; font-style: italic; }
 }
 .weekend h2 { margin-bottom: 32px; }
 .weekend .schedule-note { margin: -22px 0 24px; color: #6d5841; font: 13px/1.5 var(--sans); }
+.weekend-race-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  max-width: 680px;
+  margin: 8px auto 0;
+  padding: 18px 22px;
+  border: 1px solid #a68d6a;
+  border-radius: 4px;
+  background: #eee5d7;
+  color: #564632;
+  font: 600 15px/1.6 var(--sans);
+  text-align: left;
+  text-decoration: none;
+  transition: background 0.2s, border-color 0.2s, transform 0.2s;
+}
+.weekend-race-link span:last-child { flex: 0 0 auto; font-size: 20px; }
+.weekend-race-link:hover {
+  border-color: #72583f;
+  background: #e5dac8;
+  transform: translateY(-2px);
+}
 
 .cards-scroll {
   overflow: auto;
